@@ -1,33 +1,57 @@
-The [sonic-mgmt](https://github.com/sonic-net/sonic-mgmt) repository is part of the [SONiC](https://sonicfoundation.dev/) project. The code of this repository is mainly for:
+The [sonic-mgmt](https://github.com/sonic-net/sonic-mgmt) repository is part of the [SONiC](https://sonicfoundation.dev/) project. This repository primarily supports:
 * SONiC testbed deployment
 * SONiC feature testing
 
-This wiki serves as the central hub for documentation, ownership, and collaboration guidelines for the sonic-mgmt repository. It is intended to help contributors, maintainers, and community members navigate the test infrastructure, contribute effectively, and stay aligned on priorities.
+This wiki is the central hub for documentation, ownership, and collaboration guidelines for sonic-mgmt. It is designed to help contributors, maintainers, and community members navigate the test infrastructure, contribute effectively, and stay aligned on project priorities.
 
-## Feature owners
-The table below tracks ownership of key features and test modules in the repository. Ownership helps ensure accountability for reviews, issue triage, and maintenance.
+## Code Owners
 
-Feature areas | Folders and files | Owners (GithubId/Name/Company)
--|-|-
+Code ownership is tracked in the [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS) file.
 
-📘 **Responsibility of feature owners**
+For new pull requests, GitHub will automatically suggest or assign reviewers based on CODEOWNERS.
+
+**📘 Responsibilities of Code Owners**
 * Review pull requests
 * Triage issues
 
-✅ **Self-Assigning Ownership**
+**✅ Self-Assigning Ownership**
 
-Contributors, active community members, experts of certain features are encouraged to self-assign as feature owners. As a feature owner, you are expected to take responsibility for timely PR reviews and issue triage. The goal is to ensure that pull requests are reviewed and merged promptly, and issues are addressed without delay. Repository maintainers reserve the right to adjust feature ownership assignments as needed to maintain project health and responsiveness.
+Contributors, active community members, and feature experts are encouraged to self-assign as feature owners. As a feature owner, you are expected to review pull requests and triage issues promptly. The goal is to ensure timely reviews, merges, and issue resolution. Repository maintainers may adjust feature ownership as needed to maintain project health and responsiveness.
 
-💻 **PR & Issue Routing**
+To self-assign as a code owner, submit a PR updating [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS). Having multiple owners per feature area is encouraged.
 
-PR Authors: Refer to this table to tag appropriate reviewers.
-Issue Authors: Use this table to assign owners for triage and resolution.
+**💻 PR & Issue Routing**
 
+* **PR Authors:** Refer to [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS) to tag appropriate reviewers if one is not auto-assigned.
+* **Issue Authors:** Use the CODEOWNERS file to assign owners for triage and resolution.
 
-## SONiC Test subgroup meeting
+## SONiC Test Subgroup Meeting
 
-Meeting links can be found from the SONiC community meeting calendar: [SONiC Community Meeting Calendar](https://sonic-net.github.io/SONiC/Calendar.html)
+Regular community meetings are held by the SONiC test subgroup to discuss test-related topics.
 
-Date | Host | Topic 
+Meeting links and schedules are available in the [SONiC Community Meeting Calendar](https://sonic-net.github.io/SONiC/Calendar.html).
+
+To accommodate global contributors, there are two meeting series:
+* **West time zone:** Every 4 weeks on Wednesday, 15:00–16:00 (UTC)
+* **East time zone:** Every 4 weeks on Wednesday, 07:00–08:00 (UTC)
+
+Meeting frequency may increase based on topics and community needs. Always check the [SONiC Community Meeting Calendar](https://sonic-net.github.io/SONiC/Calendar.html) for the latest schedule.
+
+Typical meeting topics include:
+* Test plan reviews
+* Issue triage
+* PR reviews
+* Community collaboration process improvements
+
+To reserve time for a test plan review or specific discussion, email the meeting hosts. Reserved topics are discussed first; remaining time is used for issue triage or PR reviews.
+
+Current meeting hosts: xiwang5@microsoft.com, yinxi@microsoft.com.
+
+The community is considering adding more meeting hosts.
+
+If a topic is reserved, hosts will update the table below with the scheduled topic.
+
+Date | Host | Topic
 -|-|-
-2025-7-9 07:00 AM ~ 08:00 AM (UTC) | Xin Wang (xiwang5@microsoft.com) | Issue triage and PR review
+2025-07-23 15:00–16:00 (UTC) |  |
+2025-07-09 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | Issue triage and PR review
