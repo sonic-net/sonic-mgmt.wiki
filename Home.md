@@ -55,3 +55,14 @@ Date | Host | Topic
 -|-|-
 2025-07-23 15:00–16:00 (UTC) |  |
 2025-07-09 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | Issue triage and PR review
+
+Meeting minutes will be sent to the mailing list sonic-test@lists.sonicfoundation.dev
+Please refer to [SONiC Test Subgroup Mailing List](https://lists.sonicfoundation.dev/g/sonic-test) for how to subscribe.
+
+## Github ID - Email
+
+Sometimes, discussions in Issues or Pull Request comments are not sufficient, and it becomes necessary to contact community members by email for further conversation. However, finding a community member's email address can be challenging. To make this easier, the table below tracks additional information about community members, such as GitHub ID, name, email address, company, and more. Sharing information beyond your GitHub ID is completely voluntary—please feel free to update the table if you are willing to share these details with the community.
+
+Github ID |  Name | Email | Company | Extra
+-|-|-|-|-
+wangxin | Xin Wang | xiwang5@microsoft.com | Microsoft |
