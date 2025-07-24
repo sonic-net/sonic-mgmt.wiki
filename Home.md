@@ -29,13 +29,13 @@ To self-assign as a code owner, submit a PR updating [.github/CODEOWNERS](https:
 
 Regular community meetings are held by the SONiC test subgroup to discuss test-related topics.
 
-Meeting links and schedules are available in the [SONiC Community Meeting Calendar](https://sonic-net.github.io/SONiC/Calendar.html).
+Meeting links and schedules are available in the [SONiC Community Meeting Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/sonic-foundation?__hstc=59360498.f0d34907c320cbe3866ccef85f692ea8.1749624733527.1752568382987.1753338934312.5&__hssc=59360498.3.1753338934312&__hsfp=3539665367&view=week).
 
 To accommodate global contributors, there are two meeting series:
 * **West time zone:** Every 4 weeks on Wednesday, 15:00–16:00 (UTC)
 * **East time zone:** Every 4 weeks on Wednesday, 07:00–08:00 (UTC)
 
-Meeting frequency may increase based on topics and community needs. Always check the [SONiC Community Meeting Calendar](https://sonic-net.github.io/SONiC/Calendar.html) for the latest schedule.
+Meeting frequency may increase based on topics and community needs. Always check the [SONiC Community Meeting Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/sonic-foundation?__hstc=59360498.f0d34907c320cbe3866ccef85f692ea8.1749624733527.1752568382987.1753338934312.5&__hssc=59360498.3.1753338934312&__hsfp=3539665367&view=week) for the latest schedule.
 
 Typical meeting topics include:
 * Test plan reviews
