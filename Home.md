@@ -43,17 +43,26 @@ Typical meeting topics include:
 * PR reviews
 * Community collaboration process improvements
 
-To reserve time for a test plan review or specific discussion, email the meeting hosts. Reserved topics are discussed first; remaining time is used for issue triage or PR reviews.
+**How to book a topic:** To reserve time for a topic like test plan review or specific discussion, please email the meeting hosts in advance. Reserved topics are discussed first; remaining time can be used for issue triage or PR reviews.
 
-Current meeting hosts: xiwang5@microsoft.com, yinxi@microsoft.com.
+Current meeting hosts: 
+* Ying Xie yinxi@microsoft.com
+* Xin Wang xiwang5@microsoft.com
 
-The community is considering adding more meeting hosts.
+The community is considering adding more meeting hosts in the future.
 
 If a topic is reserved, hosts will update the table below with the scheduled topic.
 
 Date | Host | Topic
 -|-|-
-2025-07-23 15:00–16:00 (UTC) |  |
+2025-10-29 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | 
+2025-10-15 15:00–16:00 (UTC) |  |
+2025-10-01 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | 
+2025-09-17 15:00–16:00 (UTC) |  |
+2025-09-03 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | 
+2025-08-20 15:00–16:00 (UTC) |  |
+2025-08-06 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | 
+2025-07-23 15:00–16:00 (UTC) |  | Cancelled
 2025-07-09 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | Issue triage and PR review
 
 Meeting minutes will be sent to the mailing list sonic-test@lists.sonicfoundation.dev
