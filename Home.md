@@ -56,7 +56,7 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 Date | Host | Topic
 -|-|-
 2025-10-29 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | 
-2025-10-15 15:00–16:00 (UTC) |  |
+2025-10-15 15:00–16:00 (UTC) |  | Cancel - many community members are at OCP.
 2025-10-01 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | Cancelled due to public holiday.
 2025-09-17 15:00–16:00 (UTC) |  |
 2025-09-03 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | https://github.com/sonic-net/sonic-pipelines/pull/102 by Nvidia
