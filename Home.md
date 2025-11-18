@@ -57,7 +57,7 @@ Date | Host | Topic
 -|-|-
 2025-12-24 07:00–08:00 (UTC) |  | 
 2025-12-10 15:00–16:00 (UTC) |  | 
-2025-11-26 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF<br>[Alibaba] - </p>
+2025-11-26 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min<br>[Alibaba] - , 40 min</p>
 2025-11-12 15:00–16:00 (UTC) | Ying Xie (yinxi@microsoft.com) | Issue triage 
 2025-10-29 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | 
 2025-10-15 15:00–16:00 (UTC) |  | Cancel - many community members are at OCP.
