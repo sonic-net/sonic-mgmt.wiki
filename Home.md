@@ -25,7 +25,7 @@ To self-assign as a code owner, submit a PR updating [.github/CODEOWNERS](https:
 * **PR Authors:** Refer to [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS) to tag appropriate reviewers if one is not auto-assigned.
 * **Issue Authors:** Use the CODEOWNERS file to assign owners for triage and resolution.
 
-** 📘Guidelines **
+**📘 Guidelines**
 * [Code owner guidelines](https://github.com/sonic-net/sonic-mgmt/wiki/Code-owner-guidelines)
 
 ## SONiC Test Subgroup Meeting
