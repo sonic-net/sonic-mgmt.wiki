@@ -56,7 +56,7 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 Date | Host | Topic
 -|-|-
 2026-01-22 07:00–08:00 (UTC) |  | 
-2026-01-07 15:00–16:00 (UTC) |  | 
+2026-01-07 15:00–16:00 (UTC) | Ying Xie (yinxi@microsoft.com) | Issue triage  
 2025-12-24 07:00–08:00 (UTC) |  | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min</p>
 2025-12-10 15:00–16:00 (UTC) |  | 
 2025-11-26 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min<br>[Alibaba, Yubin Lee] - The widespread application of vSONiC in Alibaba's development/testing scenarios, 40 min</p>
