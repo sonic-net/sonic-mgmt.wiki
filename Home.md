@@ -56,23 +56,29 @@ The community is considering adding more meeting hosts in the future.
 
 If a topic is reserved, hosts will update the table below with the scheduled topic.
 
-Date | Host | Topic
--|-|-
-2026-01-21 07:00–08:00 (UTC) | Xin Wang <xiwang5@microsoft.com> | <p>Review and demo of a mechanism to set expiry dates for skipped tests in sonic-mgmt. [Microsoft, Sai Kiran Gummaraj, 45 minutes]</p> 
-2026-01-07 15:00–16:00 (UTC) | Ying Xie (yinxi@microsoft.com) | Issue triage  
-2025-12-24 07:00–08:00 (UTC) |  | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min</p>
-2025-12-10 15:00–16:00 (UTC) |  | 
-2025-11-26 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min<br>[Alibaba, Yubin Lee] - The widespread application of vSONiC in Alibaba's development/testing scenarios, 40 min</p>
-2025-11-12 15:00–16:00 (UTC) | Ying Xie (yinxi@microsoft.com) | Issue triage 
-2025-10-29 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | 
-2025-10-15 15:00–16:00 (UTC) |  | Cancel - many community members are at OCP.
-2025-10-01 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | Cancelled due to public holiday.
-2025-09-17 15:00–16:00 (UTC) |  |
-2025-09-03 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | https://github.com/sonic-net/sonic-pipelines/pull/102 by Nvidia
-2025-08-20 15:00–16:00 (UTC) |  |
-2025-08-06 07:00–08:00 (UTC) | Roy Sror (roysr@nvidia.com) | 
-2025-07-23 15:00–16:00 (UTC) |  | Cancelled
-2025-07-09 07:00–08:00 (UTC) | Xin Wang (xiwang5@microsoft.com) | Issue triage and PR review
+Date | Zone | Host | Topic
+-|-|-|-
+2026-04-15 07:00-08:00 (UTC) | East |  | 
+2026-04-01 15:00–16:00 (UTC) | West |  |
+2026-03-18 07:00-08:00 (UTC) | East |  | 
+2026-03-04 16:00–17:00 (UTC) | West |  |
+2026-02-18 07:00-08:00 (UTC) | East |  | 
+2026-02-04 16:00–17:00 (UTC) | West |  |
+2026-01-21 07:00–08:00 (UTC) | East | Xin Wang <xiwang5@microsoft.com> | <p>Review and demo of a mechanism to set expiry dates for skipped tests in sonic-mgmt. [Microsoft, Sai Kiran Gummaraj, 45 minutes]</p> 
+2026-01-07 16:00–17:00 (UTC) | West | Ying Xie (yinxi@microsoft.com) | Issue triage  
+2025-12-24 07:00–08:00 (UTC) | East |  | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min</p>
+2025-12-10 16:00–17:00 (UTC) | West |  | 
+2025-11-26 07:00–08:00 (UTC) | East | Roy Sror (roysr@nvidia.com) | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min<br>[Alibaba, Yubin Lee] - The widespread application of vSONiC in Alibaba's development/testing scenarios, 40 min</p>
+2025-11-12 16:00–17:00 (UTC) | West | Ying Xie (yinxi@microsoft.com) | Issue triage 
+2025-10-29 07:00–08:00 (UTC) | East | Xin Wang (xiwang5@microsoft.com) | 
+2025-10-15 15:00–16:00 (UTC) | West |  | Cancel - many community members are at OCP.
+2025-10-01 07:00–08:00 (UTC) | East | Roy Sror (roysr@nvidia.com) | Cancelled due to public holiday.
+2025-09-17 15:00–16:00 (UTC) | West |  |
+2025-09-03 07:00–08:00 (UTC) | East | Xin Wang (xiwang5@microsoft.com) | https://github.com/sonic-net/sonic-pipelines/pull/102 by Nvidia
+2025-08-20 15:00–16:00 (UTC) | West |  |
+2025-08-06 07:00–08:00 (UTC) | East | Roy Sror (roysr@nvidia.com) | 
+2025-07-23 15:00–16:00 (UTC) | West |  | Cancelled
+2025-07-09 07:00–08:00 (UTC) | East | Xin Wang (xiwang5@microsoft.com) | Issue triage and PR review
 
 Meeting minutes will be sent to the mailing list sonic-test@lists.sonicfoundation.dev
 Please refer to [SONiC Test Subgroup Mailing List](https://lists.sonicfoundation.dev/g/sonic-test) for how to subscribe.
