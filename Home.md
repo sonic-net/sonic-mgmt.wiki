@@ -63,7 +63,7 @@ Date | Zone | Host | Topic
 2026-03-18 07:00-08:00 (UTC) | East |  | 
 2026-03-04 16:00–17:00 (UTC) | West |  |
 2026-02-18 07:00-08:00 (UTC) | East |  | 
-2026-02-04 16:00–17:00 (UTC) | West |  |
+2026-02-04 16:00–17:00 (UTC) | West | Max Xiao <mxiao@arista.com> | Issue triage
 2026-01-21 07:00–08:00 (UTC) | East | Xin Wang <xiwang5@microsoft.com> | <p>Review and demo of a mechanism to set expiry dates for skipped tests in sonic-mgmt. [Microsoft, Sai Kiran Gummaraj, 45 minutes]</p> 
 2026-01-07 16:00–17:00 (UTC) | West | Ying Xie (yinxi@microsoft.com) | Issue triage  
 2025-12-24 07:00–08:00 (UTC) | East |  | <p>[Marvell] MC-LAG PTF - Discussion on bring up of MCLAG PTF, 20 min</p>
