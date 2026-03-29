@@ -4,26 +4,19 @@ The [sonic-mgmt](https://github.com/sonic-net/sonic-mgmt) repository is part of 
 
 This wiki is the central hub for documentation, ownership, and collaboration guidelines for sonic-mgmt. It is designed to help contributors, maintainers, and community members navigate the test infrastructure, contribute effectively, and stay aligned on project priorities.
 
-## Code Owners
+## Code Reviewers
 
-Code ownership is tracked in the [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS) file.
+This repo uses a [GitHub Actions workflow](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/workflows/assignReviewers.yaml) to automatically assign reviewers for new pull requests. The workflow identifies the top contributors from git history for files touched by the PR and requests them as reviewers.
 
-For new pull requests, GitHub will automatically suggest or assign reviewers based on CODEOWNERS.
+**How it works:**
 
-**📘 Responsibilities of Code Owners**
-* Review pull requests
-* Triage issues
+1. A [codeowners-cli tool](https://github.com/sonic-net/sonic-pipelines/tree/main/scripts/code-owners) analyzes git history to identify top contributors per file/folder.
+2. The tool output is stored in [.github/.code-reviewers/contributors.yaml](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/.code-reviewers/contributors.yaml) and used to generate a reviewer index.
+3. When a PR is opened, the [assignReviewers workflow](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/workflows/assignReviewers.yaml) matches changed files to contributors and assigns reviewers automatically.
 
-**✅ Self-Assigning Ownership**
+**Refreshing the contributors list:**
 
-Contributors, active community members, and feature experts are encouraged to self-assign as feature owners. As a feature owner, you are expected to review pull requests and triage issues promptly. The goal is to ensure timely reviews, merges, and issue resolution. Repository maintainers may adjust feature ownership as needed to maintain project health and responsiveness.
-
-To self-assign as a code owner, submit a PR updating [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS). Having multiple owners per feature area is encouraged.
-
-**💻 PR & Issue Routing**
-
-* **PR Authors:** Refer to [.github/CODEOWNERS](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/CODEOWNERS) to tag appropriate reviewers if one is not auto-assigned.
-* **Issue Authors:** Use the CODEOWNERS file to assign owners for triage and resolution.
+The contributors list needs to be refreshed periodically by manually running the codeowners-cli tool. See [run.sh](https://github.com/sonic-net/sonic-mgmt/blob/master/.github/.code-reviewers/run.sh) for an example.
 
 **📘 Guidelines**
 * [Code owner guidelines](https://github.com/sonic-net/sonic-mgmt/wiki/Code-owner-guidelines)
