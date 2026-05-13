@@ -25,7 +25,7 @@ The contributors list needs to be refreshed periodically by manually running the
 
 Regular community meetings are held by the SONiC test subgroup to discuss test-related topics.
 
-Meeting links and schedules are available in the [SONiC Community Meeting Calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/sonic-foundation?__hstc=59360498.f0d34907c320cbe3866ccef85f692ea8.1749624733527.1752568382987.1753338934312.5&__hssc=59360498.3.1753338934312&__hsfp=3539665367&view=week).
+Meeting links and schedules are available in the [SONiC Community Meeting Calendar](https://github.com/sonic-net/SONiC/wiki/SONiC-Working-Group-Master-List-and-Schedules).
 
 To accommodate global contributors, there are two meeting series:
 * **West time zone:** Every 4 weeks on Wednesday, 15:00–16:00 (UTC) - [Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/94737771594?password=c0ff15a1-ec75-4658-bc98-6a194ae1157b)
