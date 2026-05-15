@@ -51,7 +51,7 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 
 Date | Zone | Host | Topic
 -|-|-|-
-2026-04-15 07:00-08:00 (UTC) | East |  | 
+2026-04-15 07:00-08:00 (UTC) | East |  | Issue triage
 2026-04-01 15:00–16:00 (UTC) | West |  |
 2026-03-18 16:00–17:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | <p>[Microsoft, Jing Kan] [BMC High Level test plan](https://github.com/sonic-net/sonic-mgmt/pull/22688) </p>
 2026-03-18 07:00-08:00 (UTC) | East |  | 
