@@ -51,6 +51,18 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 
 Date | Zone | Host | Topic
 -|-|-|-
+2026-10-28 07:00-08:00 (UTC) | East |  |
+2026-10-14 15:00–16:00 (UTC) | West |  |
+2026-09-30 07:00-08:00 (UTC) | East |  |
+2026-09-16 15:00–16:00 (UTC) | West |  |
+2026-09-02 07:00-08:00 (UTC) | East |  |
+2026-08-19 15:00–16:00 (UTC) | West |  |
+2026-08-05 07:00-08:00 (UTC) | East |  |
+2026-07-22 15:00–16:00 (UTC) | West |  |
+2026-07-08 07:00-08:00 (UTC) | East |  |
+2026-06-24 15:00–16:00 (UTC) | West |  |
+2026-06-10 07:00-08:00 (UTC) | East |  |
+2026-05-27 15:00–16:00 (UTC) | West |  |
 2026-05-13 07:00-08:00 (UTC) | East |  | Cancelled
 2026-04-29 15:00–16:00 (UTC) | West |  |
 2026-04-15 07:00-08:00 (UTC) | East |  | Issue triage
