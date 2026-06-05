@@ -61,7 +61,7 @@ Date | Zone | Host | Topic
 2026-07-22 15:00–16:00 (UTC) | West |  |
 2026-07-08 07:00-08:00 (UTC) | East |  |
 2026-06-24 15:00–16:00 (UTC) | West |  |
-2026-06-10 07:00-08:00 (UTC) | East |  |
+2026-06-10 07:00-08:00 (UTC) | East |  | [Alibaba, Yubin Li] [Tier 1 Ranking Test HLD](https://github.com/sonic-net/SONiC/pull/2351)
 2026-05-27 15:00–16:00 (UTC) | West |  | Make suggestions to TSC to add more companies to the auto reviewer list.
 2026-05-13 07:00-08:00 (UTC) | East |  | Cancelled
 2026-04-29 15:00–16:00 (UTC) | West |  |
