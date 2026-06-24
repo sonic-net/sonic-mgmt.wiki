@@ -101,4 +101,4 @@ Sometimes, discussions in Issues or Pull Request comments are not sufficient, an
 
 Github ID |  Name | Email | Company | Extra
 -|-|-|-|-
-wangxin | Xin Wang | xiwang5@microsoft.com | Microsoft |
+|  |  | |
