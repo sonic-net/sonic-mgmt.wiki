@@ -45,7 +45,8 @@ Typical meeting topics include:
 
 Current meeting hosts: 
 * Ying Xie yinxi@microsoft.com
-* Xin Wang xiwang5@microsoft.com
+* Storm Liang stormliang@microsoft.com
+* Jianquan Ye jianquanye@microsoft.com
 
 The community is considering adding more meeting hosts in the future.
 
