@@ -62,7 +62,7 @@ Date | Zone | Host | Topic
 2026-08-19 15:00–16:00 (UTC) | West |  |
 2026-08-05 07:00-08:00 (UTC) | East |  |
 2026-07-22 15:00–16:00 (UTC) | West |  |
-2026-07-08 07:00-08:00 (UTC) | East |  |
+2026-07-08 07:00-08:00 (UTC) | East | Jianquan Ye <jianquanye@microsoft.com> | <p>1. How to avoid duplicate work for the community issue? <br>2.	How could we get the PRs been merged faster? <br>3.	Should the bug always closed with the relevant fix?  We see the bug was closed, but seems no PR mentioned for the fix  </p>
 2026-06-24 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | <p>[Marvel, Madhukiran A S] [PBRS test plan](https://github.com/sonic-net/sonic-mgmt/pull/25213 ) <br> [Marvel, Adarsh Patil] [OSPF test plan](https://github.com/sonic-net/sonic-mgmt/pull/25093) <br> [Marvel, Bhavana Chovva] [Storm-control test plan](https://github.com/sonic-net/sonic-mgmt/pull/25260) </p>
 2026-06-10 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | Issue triage
 2026-06-10 07:00-08:00 (UTC) | East |  | [Alibaba, Yubin Li] [Tier 1 Ranking Test HLD](https://github.com/sonic-net/SONiC/pull/2351)
