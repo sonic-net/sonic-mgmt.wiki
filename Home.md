@@ -28,8 +28,8 @@ Regular community meetings are held by the SONiC test subgroup to discuss test-r
 Meeting links and schedules are available in the [SONiC Community Meeting Calendar](https://github.com/sonic-net/SONiC/wiki/SONiC-Working-Group-Master-List-and-Schedules).
 
 To accommodate global contributors, there are two meeting series:
-* **West time zone:** Every 2 weeks on Wednesday, 15:00–16:00 (UTC) - [Link](https://zoom.us/j/92567773874)
-  * ~~Do not use this: [Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/94737771594?password=c0ff15a1-ec75-4658-bc98-6a194ae1157b)~~
+* **West time zone:** Every 2 weeks on Wednesday, 15:00–16:00 (UTC) - [Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/94737771594?password=c0ff15a1-ec75-4658-bc98-6a194ae1157b)
+  * ~~Do not use this: [Link](https://zoom.us/j/92567773874)~~
 
 * **East time zone:** Every 4 weeks on Wednesday, 07:00–08:00 (UTC) - [Link](https://zoom-lfx.platform.linuxfoundation.org/meeting/95263236607?password=e8bc1feb-5097-4e84-bf2c-b3a5ff9d8ea2)
 
