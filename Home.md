@@ -59,7 +59,7 @@ Date | Zone | Host | Topic
 2026-10-14 15:00–16:00 (UTC) | West |  |
 2026-09-30 07:00-08:00 (UTC) | East |  |
 2026-09-16 15:00–16:00 (UTC) | West |  |
-2026-09-02 07:00-08:00 (UTC) | East | Migration from common to common2 (Sai Kiran) |
+2026-09-02 07:00-08:00 (UTC) | East |  Jianquan Ye | Migration from common to common2 (Sai Kiran) |
 2026-08-19 15:00–16:00 (UTC) | West | Ying Xie | Issue triage |
 2026-08-05 07:00-08:00 (UTC) | East |  |
 2026-08-05 15:00–16:00 (UTC) | West | Ying Xie | Issue triage |
