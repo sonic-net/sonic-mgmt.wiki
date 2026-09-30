@@ -56,7 +56,7 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 Date | Zone | Host | Topic
 -|-|-|-
 2026-10-28 07:00-08:00 (UTC) | East |  |
-2026-10-14 15:00–16:00 (UTC) | West |  |
+2026-09-30 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | <p>[HPE, Manoj Reddy] [Breakout test plan] ( https://github.com/sonic-net/sonic-mgmt/pull/26875 ) </p>
 2026-09-30 07:00-08:00 (UTC) | East |  |
 2026-09-16 15:00–16:00 (UTC) | West |  |
 2026-09-02 07:00-08:00 (UTC) | East |  Jianquan Ye | <p>1. Migration from common to common2 (Sai Kiran) <br>2. Failure-Validated xfail   -- AI powered accurate xfail on test cases based on known issues (Cong Hou) ~ 30 mins . |
