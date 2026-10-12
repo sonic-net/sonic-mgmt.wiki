@@ -55,7 +55,9 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 
 Date | Zone | Host | Topic
 -|-|-|-
+2026-10-28 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> |
 2026-10-28 07:00-08:00 (UTC) | East |  |
+2026-10-14 15:00–16:00 (UTC) | West | Cancelled due to OCP |
 2026-09-30 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | <p>[HPE, Manoj Reddy] [Breakout test plan](https://github.com/sonic-net/sonic-mgmt/pull/26875) </p>
 2026-09-30 07:00-08:00 (UTC) | East |  |
 2026-09-16 15:00–16:00 (UTC) | West |  |
