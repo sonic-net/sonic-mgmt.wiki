@@ -56,7 +56,7 @@ If a topic is reserved, hosts will update the table below with the scheduled top
 Date | Zone | Host | Topic
 -|-|-|-
 2026-11-25 15:00–16:00 (UTC) | West | Ying Xie | Issue triage |
-2026-11-11 15:00–16:00 (UTC) | West | Ying Xie | Issue triage + test plan review |
+2026-11-11 15:00–16:00 (UTC) | West | Bing / Aaron | Issue triage + test plan review |
 2026-10-28 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | Issue triage |
 2026-10-28 07:00-08:00 (UTC) | East |  |
 2026-10-14 15:00–16:00 (UTC) | West | Cancelled due to OCP |
