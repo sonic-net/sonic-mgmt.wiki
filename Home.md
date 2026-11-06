@@ -53,6 +53,12 @@ The community is considering adding more meeting hosts in the future.
 
 If a topic is reserved, hosts will update the table below with the scheduled topic.
 
+West timezone rotation order:
+* Arista
+* Cisco
+* Microsoft
+* Nexthop
+
 Date | Zone | Host | Topic
 -|-|-|-
 2026-11-25 15:00–16:00 (UTC) | West | Ying Xie | Issue triage |
