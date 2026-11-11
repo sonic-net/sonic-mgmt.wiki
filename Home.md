@@ -61,7 +61,7 @@ West timezone rotation order:
 
 Date | Zone | Host | Topic
 -|-|-|-
-2026-11-25 15:00–16:00 (UTC) | West | Ying Xie | Issue triage |
+2026-11-25 15:00–16:00 (UTC) | West | Ying Xie | 1. HLD review https://github.com/sonic-net/sonic-mgmt/pull/29138 by Devesh, Nexthop <p> 2. Issue triage |
 2026-11-11 15:00–16:00 (UTC) | West | Bing / Aaron | 1. Test plan review https://github.com/sonic-net/SONiC/pull/2619 by Ariz Zubair, Microsoft <p> 2. Issue triage |
 2026-10-28 15:00–16:00 (UTC) | West | Bhavani Parise <bhavani@cisco.com> | Issue triage |
 2026-10-28 07:00-08:00 (UTC) | East |  |
